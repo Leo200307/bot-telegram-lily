@@ -28,8 +28,8 @@ bot.setWebHook(`${URL}/bot${TOKEN}`);
 function getWelcomeMessage() {
     return {
         type: 'photo',
-        media: 'https://res.cloudinary.com/hb75ef6q/image/upload/v1785606910/img5_nmllco.jpg',
-        caption: `🙈 **LILY😈**
+        media: 'https://res.cloudinary.com/dr9nnbukz/image/upload/v1797547703/img4.jpg',
+        caption: `🙈 **DULCE LUZ😈**
 
 🔥 **𝗦𝗨𝗦𝗖𝗥𝗜𝗕𝗘𝗧𝗘😉🔥**
 
@@ -101,7 +101,7 @@ bot.on('callback_query', async (query) => {
             await bot.editMessageMedia(
                 {
                     type: 'photo',
-                    media: 'https://res.cloudinary.com/hb75ef6q/image/upload/v1785606910/img5_nmllco.jpg',
+                    media: 'https://res.cloudinary.com/dr9nnbukz/image/upload/v1797547703/img4.jpg',
                     caption: `𝗛𝗢𝗟𝗜 💕🔥
 TODOS MIS MÉTODOS DE PAGO 🥰
 
@@ -143,7 +143,7 @@ TODOS MIS MÉTODOS DE PAGO 🥰
                             [{ text: '⬅️ Volver', callback_data: 'metodo_pago' }],
                             [{ 
   text: '✅ Ya pagué', 
-  url: 'https://t.me/bebecita0077?text=Hola%20Lily,%20te%20mando%20la%20captura,%20pagué%20por%20QR%20Bolivia' 
+  url: 'https://t.me/bebecita0077?text=Hola%20Dulce,%20te%20mando%20la%20captura,%20pagué%20por%20QR%20Bolivia' 
 }]
                         ]
                     }
@@ -172,7 +172,7 @@ Envía tu captura después del pago 💎`,
                             [{ text: '⬅️ Volver', callback_data: 'metodo_pago' }],
                             [{ 
   text: '✅ Enviar captura', 
-  url: 'https://t.me/bebecita0077?text=Hola%20Lily,%20te%20mando%20la%20captura,%20pagué%20por%20PayPal' 
+  url: 'https://t.me/bebecita0077?text=Hola%20Dulce,%20te%20mando%20la%20captura,%20pagué%20por%20PayPal' 
 }]
                         ]
                     }
@@ -205,7 +205,7 @@ La suscripción por tarjeta.es de **16 USD**
                             [{ text: '💳 Ir a pagar', url: 'https://app.takenos.com/pay/a7c043c9-9afa-4c99-aa52-47d15ef7b447' }],
                             [{ 
   text: '📤 Enviar captura', 
-  url: 'https://t.me/bebecita0077?text=Hola%20Lily,%20te%20mando%20la%20captura,%20pagué%20con%20tarjeta' 
+  url: 'https://t.me/bebecita0077?text=Hola%20Dulce,%20te%20mando%20la%20captura,%20pagué%20con%20tarjeta' 
 }],
                             [{ text: '⬅️ Volver', callback_data: 'metodo_pago' }]
                         ]
@@ -234,7 +234,7 @@ Envía tu captura después del pago 💎`,
                             [{ text: '⬅️ Volver', callback_data: 'metodo_pago' }],
                             [{ 
   text: '✅ Enviar captura', 
-  url: 'https://t.me/bebecita0077?text=Hola%20Lily,%20te%20mando%20la%20captura,%20pagué%20por%20Binance' 
+  url: 'https://t.me/bebecita0077?text=Hola%20Dulce,%20te%20mando%20la%20captura,%20pagué%20por%20Binance' 
 }]
                         ]
                     }
